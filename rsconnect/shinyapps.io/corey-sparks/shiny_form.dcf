@@ -1,0 +1,10 @@
+name: shiny_form
+title:
+username: corey-sparks
+account: corey-sparks
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 16059638
+bundleId: 11175190
+url: https://corey-sparks.shinyapps.io/shiny_form/
+version: 1

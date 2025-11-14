@@ -1,0 +1,13 @@
+# R and RStudio files
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+# Environment variables (contains sensitive info)
+.Renviron
+# Google authentication secrets
+.secrets/
+# Temporary files
+*.log
+*.tmp
+.secrets
